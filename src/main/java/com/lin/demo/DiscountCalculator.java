@@ -13,7 +13,7 @@ public class DiscountCalculator {
         if (totalCents >= 20_000) {
             return totalCents * 80 / 100;
         }
-        if (totalCents > 10_000) {
+        if (totalCents >= 10_000) {
             return totalCents * 90 / 100;
         }
         return totalCents;
